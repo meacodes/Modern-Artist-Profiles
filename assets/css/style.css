@@ -1,0 +1,693 @@
+/**
+ * Modern Artist Profiles Pro - Frontend Styles
+ * 
+ * @package ModernArtistProfilesPro
+ * @copyright 2024 Meacodes.com
+ */
+
+/* CSS Variables */
+:root {
+    --mapp-primary-color: #0073aa;
+    --mapp-secondary-color: #f8f9fa;
+    --mapp-accent-color: #e74c3c;
+    --mapp-text-color: #333;
+    --mapp-text-light: #666;
+    --mapp-border-color: #ddd;
+    --mapp-border-radius: 8px;
+    --mapp-spacing: 20px;
+    --mapp-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    --mapp-shadow-hover: 0 4px 8px rgba(0,0,0,0.15);
+    --mapp-transition: all 0.3s ease;
+}
+
+/* Artist Profile Page */
+.mapp-artist-profile {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Profile Header */
+.mapp-profile-header {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 30px;
+    background: #fff;
+    padding: 30px;
+    border-radius: var(--mapp-border-radius);
+    box-shadow: var(--mapp-shadow);
+    margin-bottom: var(--mapp-spacing);
+}
+
+.mapp-profile-image {
+    text-align: center;
+}
+
+.mapp-avatar {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid var(--mapp-primary-color);
+    box-shadow: var(--mapp-shadow);
+}
+
+.mapp-profile-info h1 {
+    margin: 0 0 15px 0;
+    color: var(--mapp-text-color);
+    font-size: 2.5rem;
+    font-weight: 700;
+}
+
+.mapp-artist-bio {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: var(--mapp-text-light);
+    margin-bottom: 20px;
+}
+
+/* Social Links */
+.mapp-social-links-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.mapp-social-links {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.mapp-social-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background: var(--mapp-primary-color);
+    color: white;
+    border-radius: 50%;
+    text-decoration: none;
+    transition: var(--mapp-transition);
+    font-size: 18px;
+}
+
+.mapp-social-link:hover {
+    background: #005a87;
+    transform: translateY(-2px);
+    box-shadow: var(--mapp-shadow-hover);
+    color: white;
+}
+
+.mapp-donation-button-container {
+    flex-shrink: 0;
+}
+
+.mapp-donation-link-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 20px;
+    background: linear-gradient(135deg, #e74c3c, #c0392b);
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: 600;
+    font-size: 14px;
+    transition: var(--mapp-transition);
+    box-shadow: var(--mapp-shadow);
+    white-space: nowrap;
+}
+
+.mapp-donation-link-button:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--mapp-shadow-hover);
+    color: white;
+}
+
+.mapp-donation-link-button .dashicons {
+    animation: heartbeat 2s infinite;
+}
+
+@keyframes heartbeat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+}
+
+/* Products Section */
+.mapp-products-section {
+    background: #fff;
+    padding: 30px;
+    border-radius: var(--mapp-border-radius);
+    box-shadow: var(--mapp-shadow);
+    margin-bottom: var(--mapp-spacing);
+}
+
+.mapp-products-section h2 {
+    margin: 0 0 20px 0;
+    color: var(--mapp-text-color);
+    font-size: 1.8rem;
+    font-weight: 600;
+}
+
+/* Products Grid */
+.mapp-products-grid.woocommerce ul.products {
+    display: grid !important;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)) !important;
+    gap: 20px !important;
+    list-style-type: none !important;
+    padding-left: 0 !important;
+    margin-left: 0 !important;
+    width: 100% !important;
+}
+
+.mapp-products-grid.woocommerce ul.products li.product.map-product-item {
+    float: none !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    clear: none !important;
+    display: flex !important;
+    flex-direction: column !important;
+    height: 100% !important;
+    background: #fff;
+    border-radius: var(--mapp-border-radius);
+    box-shadow: var(--mapp-shadow);
+    transition: var(--mapp-transition);
+    overflow: hidden;
+}
+
+.mapp-products-grid.woocommerce ul.products li.product.map-product-item:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--mapp-shadow-hover);
+}
+
+.mapp-products-grid.woocommerce ul.products li.product {
+    display: flex !important;
+    flex-direction: column !important;
+    height: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    float: none !important;
+    width: 100% !important;
+    clear: none !important;
+}
+
+/* Product Card */
+.mapp-product-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    text-decoration: none;
+    color: inherit;
+}
+
+.mapp-product-image {
+    position: relative;
+    height: 250px;
+    overflow: hidden;
+}
+
+.mapp-product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: var(--mapp-transition);
+}
+
+.mapp-product-card:hover .mapp-product-image img {
+    transform: scale(1.05);
+}
+
+.mapp-product-content {
+    padding: 20px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.mapp-product-title {
+    margin: 0 0 10px 0;
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: var(--mapp-text-color);
+    line-height: 1.3;
+}
+
+.mapp-product-price {
+    margin-top: auto;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--mapp-primary-color);
+}
+
+.mapp-product-price .amount {
+    color: var(--mapp-primary-color);
+}
+
+.mapp-product-price del {
+    color: var(--mapp-text-light);
+    margin-right: 8px;
+}
+
+.mapp-product-price ins {
+    text-decoration: none;
+    color: var(--mapp-accent-color);
+}
+
+/* Posts Section */
+.mapp-posts-section {
+    background: #fff;
+    padding: 30px;
+    border-radius: var(--mapp-border-radius);
+    box-shadow: var(--mapp-shadow);
+    margin-bottom: var(--mapp-spacing);
+}
+
+.mapp-posts-section h2 {
+    margin: 0 0 20px 0;
+    color: var(--mapp-text-color);
+    font-size: 1.8rem;
+    font-weight: 600;
+}
+
+.mapp-posts-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.mapp-post-card-link-wrapper {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+    background: #fff;
+    border-radius: var(--mapp-border-radius);
+    box-shadow: var(--mapp-shadow);
+    transition: var(--mapp-transition);
+    overflow: hidden;
+}
+
+.mapp-post-card-link-wrapper:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--mapp-shadow-hover);
+    color: inherit;
+}
+
+.mapp-post-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.mapp-post-thumbnail {
+    height: 200px;
+    overflow: hidden;
+}
+
+.mapp-post-thumbnail img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: var(--mapp-transition);
+}
+
+.mapp-post-card-link-wrapper:hover .mapp-post-thumbnail img {
+    transform: scale(1.05);
+}
+
+.mapp-post-content {
+    padding: 20px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.mapp-post-title {
+    margin: 0 0 10px 0;
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: var(--mapp-text-color);
+    line-height: 1.3;
+}
+
+.mapp-post-meta {
+    margin-bottom: 10px;
+    font-size: 0.9rem;
+    color: var(--mapp-text-light);
+}
+
+.mapp-post-excerpt {
+    color: var(--mapp-text-light);
+    line-height: 1.5;
+    flex-grow: 1;
+}
+
+/* Donation Section */
+.mapp-donation-section {
+    margin-top: var(--mapp-spacing);
+    padding: 30px;
+    background: #f5f6fa;
+    border-radius: var(--mapp-border-radius);
+    color: var(--mapp-text-color);
+    text-align: center;
+}
+
+.mapp-donation-section h2 {
+    color: var(--mapp-text-color);
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+.mapp-donation-description {
+    margin-bottom: 1.5rem;
+    line-height: 1.6;
+    font-size: 1.1rem;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: justify;
+    max-width: 800px;
+}
+
+.mapp-donation-button-wrapper {
+    margin-top: 20px;
+}
+
+.mapp-donation-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 15px 30px;
+    background: linear-gradient(135deg, #e74c3c, #c0392b);
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: 600;
+    font-size: 16px;
+    transition: var(--mapp-transition);
+    box-shadow: var(--mapp-shadow);
+}
+
+.mapp-donation-button:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--mapp-shadow-hover);
+    color: white;
+}
+
+.mapp-donation-button .dashicons {
+    font-size: 18px;
+    animation: heartbeat 2s infinite;
+}
+
+/* Load More Button */
+.mapp-load-more {
+    display: block;
+    width: 100%;
+    max-width: 200px;
+    margin: 30px auto 0;
+    padding: 12px 24px;
+    background: var(--mapp-primary-color);
+    color: white;
+    border: none;
+    border-radius: 25px;
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+    transition: var(--mapp-transition);
+    box-shadow: var(--mapp-shadow);
+}
+
+.mapp-load-more:hover {
+    background: #005a87;
+    transform: translateY(-2px);
+    box-shadow: var(--mapp-shadow-hover);
+}
+
+.mapp-load-more:disabled {
+    background: #ccc;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+/* Artists Archive */
+.mapp-artists-archive {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.mapp-artists-archive h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: var(--mapp-text-color);
+    font-size: 2.5rem;
+    font-weight: 700;
+}
+
+.mapp-artists-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.mapp-artist-card {
+    background: #fff;
+    border-radius: var(--mapp-border-radius);
+    box-shadow: var(--mapp-shadow);
+    overflow: hidden;
+    transition: var(--mapp-transition);
+}
+
+.mapp-artist-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--mapp-shadow-hover);
+}
+
+.mapp-artist-card-image {
+    height: 250px;
+    overflow: hidden;
+}
+
+.mapp-artist-card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: var(--mapp-transition);
+}
+
+.mapp-artist-card:hover .mapp-artist-card-image img {
+    transform: scale(1.05);
+}
+
+.mapp-artist-card-content {
+    padding: 20px;
+}
+
+.mapp-artist-card-name {
+    margin: 0 0 15px 0;
+    font-size: 1.3rem;
+    font-weight: 600;
+}
+
+.mapp-artist-card-name a {
+    color: var(--mapp-text-color);
+    text-decoration: none;
+}
+
+.mapp-artist-card-name a:hover {
+    color: var(--mapp-primary-color);
+}
+
+.mapp-artist-card-bio {
+    color: var(--mapp-text-light);
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+.mapp-artist-card-social {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 15px;
+}
+
+.mapp-artist-card-social .mapp-social-link {
+    width: 35px;
+    height: 35px;
+    font-size: 16px;
+}
+
+.mapp-artist-card-link {
+    display: inline-block;
+    padding: 8px 16px;
+    background: var(--mapp-primary-color);
+    color: white;
+    text-decoration: none;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: var(--mapp-transition);
+}
+
+.mapp-artist-card-link:hover {
+    background: #005a87;
+    color: white;
+    transform: translateY(-1px);
+}
+
+/* Pagination */
+.mapp-pagination {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.mapp-pagination .page-numbers {
+    display: inline-block;
+    padding: 10px 15px;
+    margin: 0 5px;
+    background: #fff;
+    color: var(--mapp-text-color);
+    text-decoration: none;
+    border-radius: 4px;
+    box-shadow: var(--mapp-shadow);
+    transition: var(--mapp-transition);
+}
+
+.mapp-pagination .page-numbers:hover,
+.mapp-pagination .page-numbers.current {
+    background: var(--mapp-primary-color);
+    color: white;
+}
+
+/* Error Messages */
+.mapp-error {
+    background: #f8d7da;
+    color: #721c24;
+    padding: 15px;
+    border-radius: var(--mapp-border-radius);
+    border: 1px solid #f5c6cb;
+    margin: 20px 0;
+}
+
+.mapp-no-products,
+.mapp-no-posts {
+    text-align: center;
+    padding: 40px 20px;
+    color: var(--mapp-text-light);
+    font-style: italic;
+}
+
+/* Loading States */
+.mapp-loading {
+    text-align: center;
+    padding: 40px;
+    color: var(--mapp-text-light);
+}
+
+.mapp-loading::after {
+    content: '';
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border: 2px solid #ddd;
+    border-top: 2px solid var(--mapp-primary-color);
+    border-radius: 50%;
+    animation: mapp-spin 1s linear infinite;
+    margin-left: 10px;
+}
+
+@keyframes mapp-spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .mapp-profile-header {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 20px;
+    }
+    
+    .mapp-avatar {
+        width: 150px;
+        height: 150px;
+    }
+    
+    .mapp-profile-info h1 {
+        font-size: 2rem;
+    }
+    
+    .mapp-social-links-container {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .mapp-products-grid.woocommerce ul.products {
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)) !important;
+    }
+    
+    .mapp-posts-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .mapp-artists-grid {
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    }
+    
+    .mapp-donation-description {
+        text-align: left;
+    }
+}
+
+@media (max-width: 480px) {
+    .mapp-artist-profile,
+    .mapp-artists-archive {
+        padding: 15px;
+    }
+    
+    .mapp-profile-header,
+    .mapp-products-section,
+    .mapp-posts-section,
+    .mapp-donation-section {
+        padding: 20px;
+    }
+    
+    .mapp-profile-info h1 {
+        font-size: 1.8rem;
+    }
+    
+    .mapp-avatar {
+        width: 120px;
+        height: 120px;
+    }
+    
+    .mapp-products-grid.woocommerce ul.products {
+        grid-template-columns: 1fr !important;
+    }
+    
+    .mapp-artists-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Print Styles */
+@media print {
+    .mapp-social-links-container,
+    .mapp-load-more,
+    .mapp-donation-section {
+        display: none;
+    }
+    
+    .mapp-profile-header,
+    .mapp-products-section,
+    .mapp-posts-section {
+        box-shadow: none;
+        border: 1px solid #ddd;
+    }
+} 
